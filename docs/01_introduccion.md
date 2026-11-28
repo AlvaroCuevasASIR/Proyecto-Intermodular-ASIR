@@ -77,3 +77,5 @@ fugas o falta de agua, antes de que afecten a los vecinos.
 | Mancomunidad de Aguas del Piélago | Gestora del abastecimiento en alta | Coordinar el suministro y conocer la situación del municipio |
 | Otros municipios de la Mancomunidad | Posibles clientes futuros | Disponer de un servicio similar para sus instalaciones |
 | Ribera Technologies | Empresa que desarrolla y mantiene el servicio | Ofrecer un servicio fiable, seguro y ampliable |
+
+Cada uno de estos interesados se tendrá en cuenta en el diseño del servicio, de forma que la solución responda a sus necesidades concretas.
