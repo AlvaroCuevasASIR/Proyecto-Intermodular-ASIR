@@ -1,5 +1,7 @@
 # 1. Introducción
 
+En este apartado se presenta el reto que aborda el proyecto: su contexto, la necesidad detectada, los objetivos que se persiguen y las personas o entidades interesadas.
+
 ## 1.1. Título del reto
 
 Detección temprana de averías y falta de agua en los depósitos de El Real de San Vicente
