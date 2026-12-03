@@ -12,4 +12,4 @@ Este proyecto plantea un servicio para que los ayuntamientos pequeños de la com
 
 ---
 
-Autor: Álvaro Cuevas · 2.º ASIR
+Autor: Álvaro Cuevas · 1.º ASIR
